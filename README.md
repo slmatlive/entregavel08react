@@ -1,22 +1,37 @@
-# Atlas de bolso
+
+# Atlas de Bolso
 
 **Entregável 8 · Semana 15/16 · Build, deploy e documentação**
 
 Aplicação de consulta aos estados e municípios brasileiros. Permite filtrar por nome, sigla e região, pesquisar municípios, salvar estados e alternar o tema. As consultas de localidades usam a API pública do IBGE.
 
+## Acesse o projeto
+
+- **Deploy na Vercel:** [Atlas de Bolso](https://atlas-de-bolso.vercel.app/)
+- **Repositório GitHub:** [Código-fonte](https://github.com/slmatlive/entregavel08react)
+
+A aplicação está publicada online e pode ser acessada diretamente pelo navegador, sem necessidade de instalação.
+
 ## Capturas da aplicação
 
 ### Computador
 
-![Página inicial do Atlas de bolso em uma janela de 1440 × 900 pixels](docs/desktop.png)
+![Página inicial do Atlas de Bolso em uma janela de 1440 × 900 pixels](docs/desktop.png)
 
 ### Celular
 
-![Página inicial do Atlas de bolso em uma tela de 390 × 844 pixels](docs/mobile.png)
+![Página inicial do Atlas de Bolso em uma tela de 390 × 844 pixels](docs/mobile.png)
 
 ## Tecnologias
 
-React 19, JavaScript com JSX, Vite 8, Tailwind CSS 4 com PostCSS, React Router 7 e ESLint 9.
+- React 19
+- JavaScript com JSX
+- Vite 8
+- Tailwind CSS 4 com PostCSS
+- React Router 7
+- ESLint 9
+- API pública do IBGE
+- Vercel
 
 ## Como executar
 
@@ -39,8 +54,10 @@ npm run preview
 
 - Páginas conectadas por React Router e layout responsivo com Tailwind CSS.
 - Tratamento de carregamento, resultado vazio e erro com opção de nova tentativa. Requisições antigas são canceladas.
-- Estados salvos e tema ficam em `localStorage`. Links diretos como `/estados/MA` funcionam com a regra de rotas da SPA.
-- `npm run build` gera a pasta `dist/`. As capturas da interface estão em `docs/`.
+- Estados salvos e tema ficam em `localStorage`.
+- Links diretos como `/estados/MA` funcionam com a regra de rotas da SPA.
+- `npm run build` gera a pasta `dist/`.
+- As capturas da interface estão em `docs/`.
 
 ## Roteiro de verificação
 
@@ -56,20 +73,29 @@ Abra `/estados`. Pesquise `maranhao` ou filtre por Nordeste, selecione Maranhão
 | `/salvos` | Estados escolhidos nesta instalação do navegador |
 | `/sobre` | Informações sobre os dados |
 
-As listas são obtidas em `/api/v1/localidades/estados` e `/api/v1/localidades/estados/{UF}/municipios`. [Documentação do IBGE](https://servicodados.ibge.gov.br/api/docs/localidades).
+As listas são obtidas em `/api/v1/localidades/estados` e `/api/v1/localidades/estados/{UF}/municipios`.
 
-O mapa foi desenhado a partir do contorno geográfico do Brasil. [GeoJSON cartográfico](https://github.com/johan/world.geo.json/blob/master/countries/BRA.geo.json) · [Natural Earth](https://www.naturalearthdata.com/).
+[Documentação do IBGE](https://servicodados.ibge.gov.br/api/docs/localidades).
 
-## Publicação na Vercel
+O mapa foi desenhado a partir do contorno geográfico do Brasil.
 
-O projeto está organizado para a Vercel encontrar o `package.json` na raiz e publicar a aplicação React.
+[GeoJSON cartográfico](https://github.com/johan/world.geo.json/blob/master/countries/BRA.geo.json) · [Natural Earth](https://www.naturalearthdata.com/).
 
-1. No painel da Vercel, selecione **Add New → Project** e importe o repositório `slmatlive/entregavel08react`.
-2. Confirme a pasta raiz `./`, o comando `npm run build` e a pasta publicada `dist`. O `vercel.json` mantém as rotas da SPA funcionando ao abrir um link direto ou atualizar a página.
-3. Selecione **Deploy**. Quando a compilação terminar, teste a página inicial, consulte os municípios e abra o endereço `/estados/MA` diretamente.
-4. Guarde a URL gerada pela Vercel e entregue os links reais do GitHub e do site no AVA.
+## Deploy e publicação
 
-A Vercel gera a pasta `dist` durante cada compilação, por isso ela não precisa ser enviada ao GitHub.
+O projeto foi publicado na Vercel, utilizando a integração com o repositório GitHub.
+
+Configurações de publicação:
+
+- Framework: Vite
+- Build Command: `npm run build`
+- Output Directory: `dist`
+- Install Command: `npm install`
+- Redirecionamento de rotas SPA
+
+**Endereço da aplicação publicada:**
+
+https://atlas-de-bolso.vercel.app/
 
 ## Reflexão
 
