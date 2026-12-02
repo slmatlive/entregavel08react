@@ -27,7 +27,7 @@ npm install
 npm run dev
 ```
 
-Abra o endereço local exibido pelo Vite. Para verificar o código, gerar a versão de produção e abri-la localmente, execute estes comandos na mesma pasta.
+Abra o endereço local exibido pelo Vite. Para verificar o código e gerar a versão de produção, execute estes comandos na mesma pasta.
 
 ```sh
 npm run lint
@@ -39,8 +39,8 @@ npm run preview
 
 - Páginas conectadas por React Router e layout responsivo com Tailwind CSS.
 - Tratamento de carregamento, resultado vazio e erro com opção de nova tentativa. Requisições antigas são canceladas.
-- Estados salvos e tema ficam em `localStorage`. Links diretos como `/estados/MA` são atendidos pela regra de fallback da SPA.
-- `dist/` contém a compilação de produção. As capturas da interface estão em `docs/`.
+- Estados salvos e tema ficam em `localStorage`. Links diretos como `/estados/MA` funcionam com a regra de rotas da SPA.
+- `npm run build` gera a pasta `dist/`. As capturas da interface estão em `docs/`.
 
 ## Roteiro de verificação
 
@@ -69,7 +69,8 @@ O projeto está organizado para a Vercel encontrar o `package.json` na raiz e pu
 3. Selecione **Deploy**. Quando a compilação terminar, teste a página inicial, consulte os municípios e abra o endereço `/estados/MA` diretamente.
 4. Guarde a URL gerada pela Vercel e entregue os links reais do GitHub e do site no AVA.
 
-A Vercel volta a gerar a pasta `dist` durante cada compilação. Por isso ela não precisa ser enviada ao GitHub.
+A Vercel gera a pasta `dist` durante cada compilação, por isso ela não precisa ser enviada ao GitHub.
+
 ## Reflexão
 
 **Qual o impacto de documentar e publicar um projeto no portfólio? Por que o README costuma ser lido primeiro?**
