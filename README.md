@@ -66,7 +66,7 @@ A aplicação está publicada em **[https://atlas-de-bolso.vercel.app](https://a
 
 Para reproduzir a publicação, importe este repositório na Vercel e use o comando `npm run build` com a pasta de saída `dist`. O Vite gera essa pasta durante o build; ela está no `.gitignore` e não deve ser versionada. O arquivo `vercel.json` redireciona as rotas da SPA para `index.html`, permitindo abrir diretamente endereços como [`/estados/MA`](https://atlas-de-bolso.vercel.app/estados/MA).
 
-A publicação atual foi conferida: a rota direta de Maranhão abriu e carregou os municípios e códigos do IBGE. Os arquivos `netlify.toml` e `public/_redirects` permanecem disponíveis caso seja necessário publicar também na Netlify.
+A publicação atual foi conferida: a rota direta de Maranhão abriu e carregou os municípios e códigos do IBGE.
 ## Reflexão
 
 **Qual o impacto de documentar e publicar um projeto no portfólio? Por que o README costuma ser lido primeiro?**
