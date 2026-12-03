@@ -60,13 +60,11 @@ As listas são obtidas em `/api/v1/localidades/estados` e `/api/v1/localidades/e
 
 O mapa foi desenhado a partir do contorno geográfico do Brasil. [GeoJSON cartográfico](https://github.com/johan/world.geo.json/blob/master/countries/BRA.geo.json) · [Natural Earth](https://www.naturalearthdata.com/).
 
-## Publicação na Vercel
+## Aplicação publicada
 
-A aplicação está publicada em **[https://atlas-de-bolso.vercel.app](https://atlas-de-bolso.vercel.app)**.
+[Abrir Atlas de bolso na Vercel](https://atlas-de-bolso.vercel.app/)
 
-Para reproduzir a publicação, importe este repositório na Vercel e use o comando `npm run build` com a pasta de saída `dist`. O Vite gera essa pasta durante o build; ela está no `.gitignore` e não deve ser versionada. O arquivo `vercel.json` redireciona as rotas da SPA para `index.html`, permitindo abrir diretamente endereços como [`/estados/MA`](https://atlas-de-bolso.vercel.app/estados/MA).
 
-A publicação atual foi conferida: a rota direta de Maranhão abriu e carregou os municípios e códigos do IBGE.
 ## Reflexão
 
 **Qual o impacto de documentar e publicar um projeto no portfólio? Por que o README costuma ser lido primeiro?**
