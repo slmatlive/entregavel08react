@@ -40,7 +40,7 @@ npm run preview
 - Páginas conectadas por React Router e layout responsivo com Tailwind CSS.
 - Tratamento de carregamento, resultado vazio e erro com opção de nova tentativa. Requisições antigas são canceladas.
 - Estados salvos e tema ficam em `localStorage`. Links diretos como `/estados/MA` são atendidos pela regra de fallback da SPA.
-- `dist/` contém a compilação de produção. As capturas da interface estão em `docs/`.
+- A compilação de produção é gerada em `dist/` por `npm run build`; essa pasta fica ignorada pelo Git e não precisa ser enviada ao repositório. As capturas da interface estão em `docs/`.
 
 ## Roteiro de verificação
 
@@ -60,15 +60,13 @@ As listas são obtidas em `/api/v1/localidades/estados` e `/api/v1/localidades/e
 
 O mapa foi desenhado a partir do contorno geográfico do Brasil. [GeoJSON cartográfico](https://github.com/johan/world.geo.json/blob/master/countries/BRA.geo.json) · [Natural Earth](https://www.naturalearthdata.com/).
 
-## Publicação na Netlify
+## Publicação na Vercel
 
-Este pacote está preparado para execução local e publicação posterior. A URL pública será gerada pela hospedagem.
+A aplicação está publicada em **[https://atlas-de-bolso.vercel.app](https://atlas-de-bolso.vercel.app)**.
 
-1. Envie o conteúdo da pasta, incluindo os arquivos de configuração, para um repositório GitHub da atividade. O `.gitignore` mantém as dependências e o build gerado fora do histórico.
-2. Na Netlify, importe esse repositório e confirme o comando `npm run build` e a pasta de publicação `dist`. Essas opções já estão em `netlify.toml`. Para uma publicação manual, a pasta `dist` incluída neste ZIP também contém a aplicação compilada.
-3. A regra em `public/_redirects` é copiada para `dist/_redirects` pelo Vite. Depois do deploy, abra diretamente `/estados/MA`, atualize a aba e verifique se a lista do IBGE carrega. Repita a navegação no celular.
-4. Registre o endereço gerado nesta seção do README e entregue os links reais do GitHub e do site no AVA.
+Para reproduzir a publicação, importe este repositório na Vercel e use o comando `npm run build` com a pasta de saída `dist`. O Vite gera essa pasta durante o build; ela está no `.gitignore` e não deve ser versionada. O arquivo `vercel.json` redireciona as rotas da SPA para `index.html`, permitindo abrir diretamente endereços como [`/estados/MA`](https://atlas-de-bolso.vercel.app/estados/MA).
 
+A publicação atual foi conferida: a rota direta de Maranhão abriu e carregou os municípios e códigos do IBGE. Os arquivos `netlify.toml` e `public/_redirects` permanecem disponíveis caso seja necessário publicar também na Netlify.
 ## Reflexão
 
 **Qual o impacto de documentar e publicar um projeto no portfólio? Por que o README costuma ser lido primeiro?**
